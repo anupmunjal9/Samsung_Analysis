@@ -93,5 +93,5 @@ The dataset follows a clean **Star Schema** architecture consisting of **5 Dimen
 
 Feel free to connect or reach out if you have any questions or feedback regarding this project!
 
-* **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/your-profile)
-* **GitHub:** [@your-username](https://github.com/your-username)
+* **LinkedIn:** [anupmunjal](www.linkedin.com/in/anupmunjal)
+* **GitHub:** [@anupmunjal9](https://github.com/anupmunjal9)
