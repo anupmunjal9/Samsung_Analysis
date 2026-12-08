@@ -82,7 +82,7 @@ The dataset follows a clean **Star Schema** architecture consisting of **5 Dimen
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/samsung-supply-chain-dashboard.git
+   git clone https://github.com/anupmunjal9/Samsung_Analysis.git
    ```
 2. **Explore the Data:** Navigate to the `/dataset` folder to inspect the raw CSV files.
 3. **Open the Dashboard:** Open the `.pbix` file in **Power BI Desktop**. *(If relinking data sources, point Power Query to your local `/dataset` directory).*
